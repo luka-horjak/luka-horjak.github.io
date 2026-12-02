@@ -1,10 +1,23 @@
 ---
 title: "Objave"
-bibliography: bib/bibliography.bib
+filters:
+  - multibib
+validate-yaml: false
+citeproc: false
+bibliography:
+    clanki: bib/papers.bib
+    zakljucna-dela: bib/thesis.bib
 csl: bib/apa.csl
 nocite: |
   @*
 ---
 
-::: {#refs}
+## Članki v revijah
+
+::: {#refs-clanki}
+:::
+
+## Zaključna dela 
+
+::: {#refs-zakljucna-dela}
 :::
