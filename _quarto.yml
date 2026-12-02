@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: _site
+
+lang: sl
+
+website:
+  title: "Luka Horjak"
+  site-url: https://USERNAME.github.io
+  navbar:
+    left:
+      - href: index.qmd
+        text: Domov
+      - href: raziskave.qmd
+        text: Raziskave
+      - href: objave.qmd
+        text: Objave
+      - href: poucevanje.qmd
+        text: Poučevanje
+  page-footer:
+    center: "© 2026 Luka Horjak"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss

@@ -1,0 +1,38 @@
+---
+title: "Luka Horjak"
+image: images/profil.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: envelope
+      text: E-pošta
+      href: mailto:luka.horjak@ff.uni-lj.si
+    - text: ORCID
+      href: https://orcid.org/0000-0001-9092-7384
+    - text: SICRIS
+      href: https://cris.cobiss.net/ecris/si/sl/researcher/53294
+    - text: ResearchGate
+      href: https://www.researchgate.net/profile/Luka_Horjak
+---
+
+
+
+**Asistent za slovenski jezik**\
+Oddelek za slovenistiko, Filozofska fakulteta, Univerza v Ljubljani
+
+Na Filozofski fakulteti Univerze v Ljubljani sem diplomiral (2016) in
+magistriral (2018) iz slovenistike in germanistike, leta 2026 pa doktoriral
+s področja slovenske fonetike in fonologije. Od leta 2018 kot asistent
+vodim vaje pri večini jezikoslovnih predmetov na Oddelku za slovenistiko.
+
+V raziskovalnem delu povezujem akustično analizo govora z ultrazvočnim
+opazovanjem artikulacije, ukvarjam pa se tudi z vprašanji pravorečne norme.
+
+## Raziskovalna področja
+
+- akustična in artikulacijska fonetika
+- fonologija
+- ortoepija (pravorečje)
+- zgodovina slovenščine in nemščine
