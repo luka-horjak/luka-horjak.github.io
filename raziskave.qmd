@@ -4,18 +4,24 @@ title: "Raziskave"
 
 ## Programi in projekti
 
-- Raziskovalni program P6-0215 *Slovenski jezik – bazične, kontrastivne in
-  aplikativne raziskave* (vodja: Mojca Smolej), od leta 2023
-- Bilateralni projekt BI-FR/24-25-PROTEUS-004 (vodja: Uršula Krevs Birk),
+- Raziskovalni program [P6-0215](https://cris.cobiss.net/ecris/si/sl/project/17678) *Slovenski jezik – bazične, kontrastivne in
+  aplikativne raziskave* (vodja: prof. dr. Mojca Smolej), od leta 2023
+- Bilateralni projekt [BI-FR/24-25-PROTEUS-004](https://cris.cobiss.net/ecris/si/sl/project/21454) *Od razumevanja med sorodnimi in sosednjimi jeziki k evropskemu medjezikovnemu razumevanju: vloga besednih internacionalizmov* (vodja: prof. dr. Uršula Krevs Birk),
   2024–2025
-- Sodelovanje pri *Slovenskem pravopisu 8.0* (ZRC SAZU)
+- Sodelovanje pri [*Slovenskem pravopisu 8.0*](https://slovenski-pravopis.si) (ZRC SAZU), poglavji Glasoslovni oris in Glasovno-črkovne premene (vodja: izr. prof. dr. Helena Dobrovoljc)
 
 ## Uredniško in recenzentsko delo
 
-- tehnični urednik revije *Jezik in slovstvo* (od leta 2023)
-- recenzent za revije *Jezik in slovstvo* in *Jezikoslovni zapiski* ter za
-  znanstvene monografije
+- tehnični urednik revije [*Jezik in slovstvo*](https://journals.uni-lj.si/jezikinslovstvo) (od leta 2023)
+- recenzent za revije [*Jezik in slovstvo*](https://journals.uni-lj.si/jezikinslovstvo) in [*Jezikoslovni zapiski*](https://ojs.zrc-sazu.si/jz) ter za
+  znanstveni monografiji [*Pravopis za zrnu graha*](https://doi.org/10.3986/9789610506201) in  [*Čiv, čiv, še sem živ*](https://doi.org/10.4312/9789612977306).
 
 ## Članstva
 
-- International Phonetic Association
+- [International Phonetic Association](https://www.internationalphoneticassociation.org)
+
+## Štipendije
+
+- Štipendija [Ustanove patra Stanislava Škrabca](https://www.skrabceva-ustanova.si/stipendije/) 2017–2018 in 2022–2023.
+- Štipendija CEEPUS (CIII-AT-0012, OeAD), študijsko bivanje na Dunaju od 3. 11. do 29. 11. 2019.
+- Štipendija Erasmus+ (Mobilnost z namenom prakse), Laboratorij za govorno kinematiko (vodja: izr. prof. dr. Marko Liker), [Oddelek za fonetiko](https://www.ffzg.unizg.hr/hr/odsjeci/fonetika), Filozofska fakulteta Univerze v Zagrebu, 3. 5.–14. 5. 2022: Ultrazvočna raziskava slovenskih soglasnikov.
