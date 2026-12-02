@@ -1,7 +1,10 @@
 ---
 title: "Objave"
+bibliography: bib/bibliography.bib
+csl: bib/apa.csl
+nocite: |
+  @*
 ---
 
-Celoten seznam objav je dostopen v
-[COBISS](https://plus.si.cobiss.net/opac7/bib/search?q=Luka+Horjak&db=cobib&mat=allrecords&auf=horjak%2C+luka)
-in [SICRIS](https://cris.cobiss.net/ecris/si/sl/researcher/53294).
+::: {#refs}
+:::
