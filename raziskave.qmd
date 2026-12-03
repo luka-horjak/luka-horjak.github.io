@@ -25,3 +25,13 @@ title: "Raziskave"
 - Štipendija [Ustanove patra Stanislava Škrabca](https://www.skrabceva-ustanova.si/stipendije/) 2017–2018 in 2022–2023.
 - Štipendija CEEPUS (CIII-AT-0012, OeAD), študijsko bivanje na Dunaju od 3. 11. do 29. 11. 2019.
 - Štipendija Erasmus+ (Mobilnost z namenom prakse), Laboratorij za govorno kinematiko (vodja: izr. prof. dr. Marko Liker), [Oddelek za fonetiko](https://www.ffzg.unizg.hr/hr/odsjeci/fonetika), Filozofska fakulteta Univerze v Zagrebu, 3. 5.–14. 5. 2022: Ultrazvočna raziskava slovenskih soglasnikov.
+
+## Priznanja
+
+- Priznanje Zveze slovenskih slavističnih društev za posebno uspešen doktorski študij (2026)
+
+::: {#fig-zoga}
+{{< video video/zoga-real.mp4 >}}
+
+Ultrazvočni posnetek jezika pri stavka *Brcnil je žogo v gol*.
+:::

@@ -15,6 +15,7 @@ Na Oddelku za slovenistiko Filozofske fakultete Univerza v Ljubljani vodim vaje 
 - SL2 Leksikografija, vaje
 - SL2 Lektoriranje pisnih in govorjenih besedil, vaje
 - SL1 Pravopisna in pravorečna norma slovenskega knjižnega jezika, vaje
+- SL2 Govorna tehnika, vaje
 
 V preteklih študijskih letih sem vodil tudi vaje pri predmetih:
 
@@ -23,5 +24,8 @@ V preteklih študijskih letih sem vodil tudi vaje pri predmetih:
  - SL2 Jezik v gledališču in filmu, vaje
  - SL2 Znanstveno besedilo, vaje
  - SL2 Govorjeni diskurz, vaje
- 
-**Govorilne ure** (zimski semester): ponedeljek, 10.00–11.00, kabinet 210A, prosim za najavo po e-pošti
+
+**Spletna gradiva pri predmetih**
+
+ - [Slovenski pravopis (pregled)](https://luka-horjak.github.io/Slovenski-pravopis/): gradivo pri predmetu SL1 Pravopisna in pravorečna norma slovenskega knjižnega jezika
+ - [Akustična fonetika](https://luka-horjak.github.io/akusticna-fonetika/): gradivo pri predmetih SL1 Besedilna fonetika slovenskega knjižnega jezika in SL2 Govorna tehnika

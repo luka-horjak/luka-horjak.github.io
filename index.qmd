@@ -1,20 +1,21 @@
 ---
 title: "Luka Horjak"
-image: images/profil.jpg
+image: images/profil2.jpg
 about:
   template: trestles
   image-shape: round
   image-width: 14em
   links:
-    - icon: envelope
-      text: E-pošta
+    - icon: envelope-paper-heart-fill
       href: mailto:luka.horjak@ff.uni-lj.si
-    - text: ORCID
+    - text: "{{< ai orcid >}}"
       href: https://orcid.org/0000-0001-9092-7384
-    - text: SICRIS
+    - icon: person-vcard
       href: https://cris.cobiss.net/ecris/si/sl/researcher/53294
-    - text: ResearchGate
+    - text: "{{< ai researchgate >}}"
       href: https://www.researchgate.net/profile/Luka_Horjak
+    - text: "{{< ai google-scholar >}}"
+      href: https://scholar.google.com/citations?user=9uU2mP0AAAAJ&hl
 ---
 
 
@@ -33,5 +34,5 @@ opazovanjem artikulacije, ukvarjam pa se tudi z vprašanji pravorečne norme.
 
 - akustična in artikulacijska fonetika
 - fonologija
-- ortoepija (pravorečje)
+- pravorečje
 - zgodovina slovenščine in nemščine
