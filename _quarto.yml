@@ -2,6 +2,8 @@ project:
   type: website
   pre-render: scripts/cobiss.R
   output-dir: _site
+  resources:
+    -video/
 
 lang: sl
 
