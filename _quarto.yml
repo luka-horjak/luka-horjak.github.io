@@ -1,5 +1,6 @@
 project:
   type: website
+  pre-render: scripts/cobiss.R
   output-dir: _site
 
 lang: sl
